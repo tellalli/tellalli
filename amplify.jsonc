@@ -1,0 +1,8 @@
+{
+  "name": "tellalli",
+  "deploy": {
+    "install": "echo No dependencies to install",
+    "build": "test -s public/index.html",
+    "output_directory": "public"
+  }
+}
