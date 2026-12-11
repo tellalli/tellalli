@@ -1,0 +1,19 @@
+:root {
+  font-family: "Source Sans 3", system-ui, sans-serif;
+  color: #182e37;
+  background: #f4f8fa;
+}
+body { margin: 0; }
+header, main { width: min(46rem, 88%); margin: auto; }
+header { padding: 1.5rem 0; border-bottom: 1px solid #b8c8ce; }
+header a { color: inherit; font-weight: 750; text-decoration: none; }
+main { padding: clamp(2rem, 8vw, 5rem) 0; }
+h1 { font: 500 clamp(2.8rem, 8vw, 4.75rem)/1.1 Georgia, serif; margin: 0.5em 0; }
+p, .entry { line-height: 1.65; }
+a { color: #125673; }
+a:focus-visible { outline: 3px solid #176d8d; outline-offset: 4px; }
+.entry { display: block; padding: 1.25rem; background: white; border-left: 4px solid #19738c; text-decoration: none; }
+.entry:hover strong { text-decoration: underline; }
+.entry strong, .entry span { display: block; }
+.entry span { color: #455e69; }
+pre { overflow-x: auto; padding: 1rem; background: #e5eef2; }
